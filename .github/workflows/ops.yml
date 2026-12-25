@@ -1,0 +1,7 @@
+name: ops
+on: [workflow_dispatch, repository_dispatch]
+jobs:
+  ops:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "event ${{ github.event_name }}"
